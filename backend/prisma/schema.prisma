@@ -107,6 +107,7 @@ model user {
   credits              Int                     @default(100)
   totalCreditsUsed     Int                     @default(0)
   stripeCustomerId     String?
+   avatar               string?
   stripeSubscriptionId String?
   createdAt            DateTime                @default(now())
   updatedAt            DateTime                @updatedAt
